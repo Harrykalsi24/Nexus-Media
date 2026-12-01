@@ -401,3 +401,79 @@ html[data-dot-state="interactive"] .dot__body {
   background-color: transparent !important;
   border: 2px solid var(--color--signal) !important;
 }
+
+
+/* ==========================================================================
+   CINEMATIC 3.5-SECOND HERO INTRO STYLES
+   ========================================================================== */
+.hero__letter,
+.hero__swoosh,
+.hero__media-agency {
+  stroke: currentColor;
+  stroke-linejoin: round;
+  stroke-width: 0;
+}
+
+.hero__media-agency,
+.logo__media-agency {
+  color: var(--color--text);
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-width: 0;
+}
+
+.hero__orbit {
+  fill: none;
+  stroke: var(--color--signal);
+  stroke-width: 2.2px;
+  stroke-linecap: round;
+  pointer-events: none;
+  opacity: 0;
+  filter: drop-shadow(0 0 6px var(--color--signal));
+  transform-box: view-box;
+  transform-origin: 321.8px 153.1px;
+}
+
+.hero__letter--x,
+.logo__x {
+  color: var(--color--signal) !important;
+  fill: var(--color--signal) !important;
+  stroke: var(--color--signal) !important;
+  transform-box: view-box;
+  transform-origin: 321.8px 153.1px;
+}
+
+.hero__letter--x {
+  filter: drop-shadow(0 0 8px rgba(255, 79, 43, 0.45));
+}
+
+.hero__letter--n,
+.hero__letter--e,
+.hero__letter--u,
+.hero__letter--s {
+  transform-box: view-box;
+  will-change: transform, opacity;
+}
+
+[data-intro] .hero__letter,
+[data-intro] .hero__media-agency,
+[data-intro] .hero__swoosh,
+[data-intro] .hero__role,
+[data-intro] .hero__scroll {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero__letter,
+  .hero__media-agency,
+  .hero__swoosh,
+  .hero__role,
+  .hero__scroll {
+    opacity: 1 !important;
+    transform: none !important;
+    clip-path: none !important;
+  }
+  .hero__orbit {
+    display: none !important;
+  }
+}
